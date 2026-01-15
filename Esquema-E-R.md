@@ -1,1 +1,0 @@
-# Esquema entidad relación
