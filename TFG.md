@@ -1,4 +1,4 @@
-# Tematica
+# Temática
 > Consiste en el desarrollo de una aplicación web centrada en la búsqueda y organización de imágenes. Los usuarios podrán descubrir contenido visual y guardarlo o clasificarlos de forma intuitiva y sencilla según sus intereses.
 
 # Objetivos
