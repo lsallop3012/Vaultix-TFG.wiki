@@ -1,2 +1,1 @@
-### [1. Enlace url del vídeo](https://github.com/lsallop3012/Moodly-TFG/wiki/1.-Enlace-url-del-v%C3%ADdeo)
-### [2. Enlace a Figma y enlace a url de la aplicación](https://github.com/lsallop3012/Moodly-TFG/wiki/2. Enlace a Figma y enlace a url de la aplicación)
+Lucía Salido López - TFG 
