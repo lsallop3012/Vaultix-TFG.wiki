@@ -1,6 +1,6 @@
 ## 1. Vídeo
 
-[Enlace al vídeo demostrativo](https://www.youtube.com/) — _pendiente de publicar_.
+[Enlace al vídeo demostrativo](https://youtu.be/IqyjzeR7amE).
 
 ## 2. Prototipo y despliegue
 
